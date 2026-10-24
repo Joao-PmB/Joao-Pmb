@@ -4,11 +4,14 @@
 
 João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciências da Computação na PUC Goiás. Tive meu primeiro contato com programação e tecnologias ainda no Ensino Médio, no qual, se tornou minha principal área de interesse. Tenho foco em desenvolvimento web/software, sendo a área que procuro estágio para fortalecer minhas habilidades utilizando as minhas stacks.
 
----
+
+<br>
 
 # 🎓 Faculdade
 
-| [Trabalhos de Faculdade](https://github.com/GustavoLR548/GustavoLR548/blob/main/LIST.md) | 
+<br>
+
+[![Trabalhos Relevantes](https://img.shields.io/badge/Trabalhos_da_PUC-Clique-181717?style=for-the-badge&logo=github&logoColor=white)](./faculdade.md)
 
 
 ## 🛠️ Linguagens e Ferramentas
