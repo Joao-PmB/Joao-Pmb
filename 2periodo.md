@@ -1,0 +1,7 @@
+# Técnicas de Programação
+
+- [Controle de estoque em C](./materiais/2-periodo/controle-de-estoque/estoque.c)
+
+# Engenharia de Software
+
+- [Requisitos do sistema Pergamum (PDF)](./materiais/2-periodo/requisitos-pergamum.pdf)

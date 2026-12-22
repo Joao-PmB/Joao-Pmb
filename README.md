@@ -7,12 +7,12 @@ João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciência
 
 <br>
 
-# 🎓 Faculdade
+## 🔗 Principais links
 
 <br>
 
-[![Trabalhos Relevantes](https://img.shields.io/badge/Trabalhos_da_PUC-Clique-181717?style=for-the-badge&logo=github&logoColor=white)](./faculdade.md)
-
+<a href="./faculdade.md"><img alt="Trabalhos da PUC" height="36" src="https://img.shields.io/badge/Trabalhos_da_PUC-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="./projetos.md"><img alt="Projetos" height="36" src="https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 ## 🛠️ Linguagens e Ferramentas
 
@@ -44,7 +44,7 @@ João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciência
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pejouta@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopedromb/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/62994234351)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5562994234351)
 
 <br>
 
