@@ -2,7 +2,6 @@
 
 - [Encurtador de links na nuvem](https://github.com/Joao-PmB/Aplica-o-Docker-na-Nuvem)
 - [Seminário: multicore (PDF)](./materiais/4-periodo/seminario-multicore.pdf)
-- [Seminário: processamento paralelo (PDF)](./materiais/4-periodo/seminario-processamento-paralelo.pdf)
 - [Seminário: armazenamento em nuvem (PDF)](./materiais/4-periodo/seminario-nuvem.pdf)
 
 # Redes

@@ -2,6 +2,6 @@
 
 - [Controle de estoque em C](./materiais/2-periodo/controle-de-estoque/estoque.c)
 
-# Engenharia de Software
+# Engenharia de Requisitos
 
 - [Requisitos do sistema Pergamum (PDF)](./materiais/2-periodo/requisitos-pergamum.pdf)
