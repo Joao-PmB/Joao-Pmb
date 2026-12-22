@@ -4,8 +4,15 @@
 
 João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciências da Computação na PUC Goiás. Tive meu primeiro contato com programação e tecnologias ainda no Ensino Médio, no qual, se tornou minha principal área de interesse. Tenho foco em desenvolvimento web/software, sendo a área que procuro estágio para fortalecer minhas habilidades utilizando as minhas stacks.
 
----
+
 <br>
+
+## 🔗 Principais links
+
+<br>
+
+<a href="./faculdade.md"><img alt="Trabalhos da PUC" height="36" src="https://img.shields.io/badge/Trabalhos_da_PUC-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="./projetos.md"><img alt="Projetos" height="36" src="https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 ## 🛠️ Linguagens e Ferramentas
 
@@ -37,7 +44,7 @@ João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciência
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pejouta@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaopedromb/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/62994234351)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5562994234351)
 
 <br>
 
