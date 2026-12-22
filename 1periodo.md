@@ -1,13 +1,27 @@
 # Linguagem C
 
-- [Repetição: listas 2 e 3](./materiais/1-periodo/linguagem-c/repeticao-2-e-3.pdf)
-- [Repetição: lista 4](./materiais/1-periodo/linguagem-c/repeticao-4.pdf)
-- [Repetição: lista 5](./materiais/1-periodo/linguagem-c/repeticao-5.pdf)
-- [Vetores: lista 4](./materiais/1-periodo/linguagem-c/vetores-4.pdf)
-- [Vetores: listas 5 e 6](./materiais/1-periodo/linguagem-c/vetores-5-e-6.pdf)
-- [Estrutura de dados: listas 1 e 2](./materiais/1-periodo/linguagem-c/estrutura-de-dados-1-e-2.pdf)
+- [Repetição 2: exercício 1](./materiais/1-periodo/linguagem-c/repeticao-2-ex-1.c)
+- [Repetição 2: exercício 2](./materiais/1-periodo/linguagem-c/repeticao-2-ex-2.c)
+- [Repetição 2: exercício 3](./materiais/1-periodo/linguagem-c/repeticao-2-ex-3.c)
+- [Repetição 2: exercício 4](./materiais/1-periodo/linguagem-c/repeticao-2-ex-4.c)
+- [Repetição 3: exercício 1](./materiais/1-periodo/linguagem-c/repeticao-3-ex-1.c)
+- [Repetição 3: exercício 2](./materiais/1-periodo/linguagem-c/repeticao-3-ex-2.c)
+- [Repetição 3: exercício 3](./materiais/1-periodo/linguagem-c/repeticao-3-ex-3.c)
+- [Repetição 4: exercício 1](./materiais/1-periodo/linguagem-c/repeticao-4-ex-1.c)
+- [Repetição 4: exercício 2](./materiais/1-periodo/linguagem-c/repeticao-4-ex-2.c)
+- [Repetição 4: exercício 3](./materiais/1-periodo/linguagem-c/repeticao-4-ex-3.c)
+- [Repetição 5: exercício 1](./materiais/1-periodo/linguagem-c/repeticao-5-ex-1.c)
+- [Repetição 5: exercício 2](./materiais/1-periodo/linguagem-c/repeticao-5-ex-2.c)
+- [Repetição 5: exercício 3](./materiais/1-periodo/linguagem-c/repeticao-5-ex-3.c)
+- [Repetição 5: exercício 4](./materiais/1-periodo/linguagem-c/repeticao-5-ex-4.c)
+- [Repetição 5: exercício 5](./materiais/1-periodo/linguagem-c/repeticao-5-ex-5.c)
+- [Vetores: lista 4](./materiais/1-periodo/linguagem-c/vetores-lista-4.c)
+- [Vetores: lista 5](./materiais/1-periodo/linguagem-c/vetores-lista-5.c)
+- [Vetores: lista 6](./materiais/1-periodo/linguagem-c/vetores-lista-6.c)
+- [Estrutura de dados: exercício 1](./materiais/1-periodo/linguagem-c/estrutura-de-dados-ex-1.c)
+- [Estrutura de dados: exercício 2](./materiais/1-periodo/linguagem-c/estrutura-de-dados-ex-2.c)
 - [Exercício do Beecrowd](./materiais/1-periodo/linguagem-c/beecrowd.c)
-- [Exercício de repetição](./materiais/1-periodo/linguagem-c/repeticao-2-ex-1.c)
+- [Sequência de Fibonacci](./materiais/1-periodo/linguagem-c/fibonacci.c)
 - [Área de código](./materiais/1-periodo/linguagem-c/programando.c)
 
 # Sistemas Digitais
@@ -20,5 +34,3 @@
 # Engenharia de Software
 
 - [Ferramentas CASE: Power BI e Figma](./materiais/1-periodo/engenharia-de-software/ferramentas-case.pdf)
-- [Imagem de banco 1](./materiais/1-periodo/engenharia-de-software/imagem-notebook.webp)
-- [Imagem de banco 2](./materiais/1-periodo/engenharia-de-software/imagem-2.webp)
