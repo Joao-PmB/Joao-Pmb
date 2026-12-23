@@ -9,4 +9,5 @@
 | **Portfólio** | Meu site pessoal | HTML, CSS, JavaScript | [Demo](https://portfolio-zeta-ten-aet3w7o2ef.vercel.app/) · [Código](https://github.com/Joao-PmB/Portfolio) |
 | **Card Profile** | Card com meus links e redes sociais | HTML, CSS | [Demo](https://card-profile-tan.vercel.app) · [Código](https://github.com/Joao-PmB/Card-Profile) |
 | **Laboratório SMTP** | Servidor de e-mail em rede Docker, com captura de tráfego | Docker, Redes | [Código](https://github.com/Joao-PmB/Laboratorio-Docker-SMTP) |
+| **SalesPipe** | CRM de vendas com funil Kanban e dashboard | Next.js, TypeScript, Tailwind CSS | Em breve |
 
