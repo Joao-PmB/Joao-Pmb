@@ -1,6 +1,6 @@
 [← Perfil](./README.md)
 
-# 🚀 Projetos em destaque
+# Projetos
 
 | Projeto | O que é | Tecnologias | Acesse |
 |---|---|---|---|
@@ -10,4 +10,3 @@
 | **Card Profile** | Card com meus links e redes sociais | HTML, CSS | [Demo](https://card-profile-tan.vercel.app) · [Código](https://github.com/Joao-PmB/Card-Profile) |
 | **Laboratório SMTP** | Servidor de e-mail em rede Docker, com captura de tráfego | Docker, Redes | [Código](https://github.com/Joao-PmB/Laboratorio-Docker-SMTP) |
 
-> O encurtador roda em plano gratuito: o primeiro acesso pode levar cerca de 1 minuto.
