@@ -11,8 +11,8 @@ João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciência
 
 <br>
 
-<a href="./faculdade.md"><img alt="Trabalhos da PUC" height="36" src="https://img.shields.io/badge/Trabalhos_da_PUC-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="./projetos.md"><img alt="Projetos" height="36" src="https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="./faculdade.md"><img alt="Trabalhos da PUC" height="36" src="https://img.shields.io/badge/Trabalhos_da_PUC-DC2626?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="./projetos.md"><img alt="Projetos" height="36" src="https://img.shields.io/badge/Projetos-FACC15?style=for-the-badge&logo=github&logoColor=black" /></a>
 
 ## 🛠️ Linguagens e Ferramentas
 
