@@ -35,6 +35,12 @@ João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciência
 <img alt="Jira" title="Jira" width="55px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img alt="Docker" title="Docker" width="65px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+<br><br>
+<img alt="TypeScript (aprendendo)" title="TypeScript (aprendendo)" width="50px" src="./assets/typescript-aprendendo.svg" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img alt="React JS (aprendendo)" title="React JS (aprendendo)" width="50px" src="./assets/react-aprendendo.svg" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img alt="Prisma (aprendendo)" title="Prisma (aprendendo)" width="50px" src="./assets/prisma-aprendendo.svg" />
 
 </div>
 
@@ -54,6 +60,7 @@ João Pedro de Moraes Barros, moro em Senador Canedo e sou estudante de Ciência
 - Design responsivo e UX/UI
 - React JS
 - TypeScript
+- Prisma
 - Performance e otimização web
 
 <p align="center">
